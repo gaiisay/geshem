@@ -1,0 +1,325 @@
+{
+  "designSystemProfile": {
+    "colorPalette": {
+      "primaryBlueGradient": {
+        "start": "#3147F8",
+        "end": "#29007A",
+        "direction": "linear-gradient(180deg, {start} 0%, {end} 100%)"
+      },
+      "secondaryBlueGradient": {
+        "start": "#596EFF",
+        "end": "#212D8C",
+        "direction": "linear-gradient(180deg, {start} 0%, {end} 100%)"
+      },
+      "cardBackgroundDark": "#22204E",
+      "whiteText": "#FFFFFF",
+      "lightGrayText": "#D3D3D3",
+      "darkGrayText": "#A9A9A9",
+      "shadowColor": "rgba(0, 0, 0, 0.2)",
+      "iconFillPrimary": "#FFFFFF",
+      "iconFillSecondary": "#D3D3D3",
+      "weatherIconCloudBody": "#FFFFFF",
+      "weatherIconLightningFill": "#FFD700"
+    },
+    "typography": {
+      "fontFamily": "Roboto, sans-serif",
+      "largeHeader": {
+        "fontSize": "36px",
+        "fontWeight": "bold",
+        "color": "#FFFFFF"
+      },
+      "mediumHeader": {
+        "fontSize": "24px",
+        "fontWeight": "bold",
+        "color": "#FFFFFF"
+      },
+      "subHeader": {
+        "fontSize": "16px",
+        "fontWeight": "normal",
+        "color": "#D3D3D3"
+      },
+      "bodyText": {
+        "fontSize": "14px",
+        "fontWeight": "normal",
+        "color": "#FFFFFF"
+      },
+      "smallText": {
+        "fontSize": "12px",
+        "fontWeight": "normal",
+        "color": "#D3D3D3"
+      },
+      "cardDataText": {
+        "fontSize": "14px",
+        "fontWeight": "normal",
+        "color": "#FFFFFF"
+      },
+      "cardLabelText": {
+        "fontSize": "12px",
+        "fontWeight": "normal",
+        "color": "#A9A9A9"
+      }
+    },
+    "elementStyling": {
+      "appBackground": {
+        "color": "url(#primaryBlueGradient)"
+      },
+      "appHeader": {
+        "container": {
+          "background": "none",
+          "padding": "20px"
+        },
+        "locationText": {
+          "color": "#FFFFFF"
+        },
+        "updateStatusText": {
+          "color": "#D3D3D3"
+        },
+        "iconMenu": {
+          "fill": "#FFFFFF"
+        }
+      },
+      "mainWeatherDisplay": {
+        "container": {
+          "background": "none",
+          "display": "flex",
+          "flexDirection": "column",
+          "alignItems": "center",
+          "paddingTop": "20px"
+        },
+        "temperatureValue": {
+          "fontSize": "96px",
+          "fontWeight": "normal",
+          "color": "#FFFFFF"
+        },
+        "conditionText": {
+          "fontSize": "20px",
+          "fontWeight": "normal",
+          "color": "#FFFFFF"
+        },
+        "dateText": {
+          "fontSize": "14px",
+          "fontWeight": "normal",
+          "color": "#D3D3D3"
+        },
+        "weatherIcon": {
+          "cloudBodyFill": "#FFFFFF",
+          "lightningFill": "#FFD700",
+          "shadow": "0 8px 16px rgba(0, 0, 0, 0.2)"
+        }
+      },
+      "detailCards": {
+        "container": {
+          "background": "rgba(34, 32, 78, 0.5)",
+          "borderRadius": "15px",
+          "padding": "15px",
+          "margin": "10px 20px",
+          "display": "grid",
+          "gridTemplateColumns": "1fr 1fr 1fr",
+          "gap": "10px",
+          "shadow": "0 4px 10px rgba(0, 0, 0, 0.2)"
+        },
+        "item": {
+          "dataText": {
+            "color": "#FFFFFF"
+          },
+          "labelText": {
+            "color": "#A9A9A9"
+          }
+        }
+      },
+      "hourlyForecastContainer": {
+        "container": {
+          "background": "none",
+          "padding": "0 20px 20px 20px",
+          "display": "flex",
+          "overflowX": "scroll"
+        },
+        "title": {
+          "color": "#FFFFFF",
+          "fontSize": "18px",
+          "fontWeight": "bold",
+          "margin": "0 0 10px 0"
+        },
+        "viewAllButton": {
+          "text": "#D3D3D3"
+        },
+        "forecastItem": {
+          "container": {
+            "background": "#22204E",
+            "borderRadius": "10px",
+            "padding": "10px",
+            "marginRight": "10px",
+            "display": "flex",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "minWidth": "70px",
+            "shadow": "0 2px 5px rgba(0, 0, 0, 0.1)"
+          },
+          "activeState": {
+            "background": "#596EFF"
+          },
+          "timeText": {
+            "color": "#D3D3D3"
+          },
+          "temperatureText": {
+            "color": "#FFFFFF"
+          },
+          "weatherIcon": {
+            "fill": "#FFFFFF",
+            "size": "24px"
+          }
+        }
+      },
+      "dailyForecastScreen": {
+        "background": "url(#secondaryBlueGradient)",
+        "backButton": {
+          "iconFill": "#FFFFFF"
+        },
+        "headerText": {
+          "color": "#FFFFFF",
+          "fontSize": "18px",
+          "fontWeight": "bold"
+        },
+        "moreOptionsIcon": {
+          "fill": "#FFFFFF"
+        },
+        "tomorrowSummaryCard": {
+          "container": {
+            "background": "rgba(34, 32, 78, 0.5)",
+            "borderRadius": "20px",
+            "padding": "20px",
+            "margin": "20px",
+            "display": "flex",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "shadow": "0 4px 10px rgba(0, 0, 0, 0.2)"
+          },
+          "titleText": {
+            "color": "#FFFFFF",
+            "fontSize": "20px",
+            "fontWeight": "bold"
+          },
+          "temperatureRangeText": {
+            "color": "#FFFFFF",
+            "fontSize": "36px",
+            "fontWeight": "bold"
+          },
+          "conditionText": {
+            "color": "#D3D3D3",
+            "fontSize": "16px"
+          },
+          "weatherIcon": {
+            "fill": "#FFFFFF",
+            "size": "60px",
+            "shadow": "0 8px 16px rgba(0, 0, 0, 0.2)"
+          },
+          "detailItems": {
+            "container": {
+              "display": "flex",
+              "justifyContent": "space-around",
+              "width": "100%",
+              "marginTop": "15px"
+            },
+            "item": {
+              "valueText": {
+                "color": "#FFFFFF",
+                "fontSize": "16px"
+              },
+              "labelText": {
+                "color": "#A9A9A9",
+                "fontSize": "12px"
+              },
+              "iconFill": "#D3D3D3",
+              "iconSize": "20px"
+            }
+          }
+        },
+        "dailyForecastList": {
+          "container": {
+            "background": "none",
+            "padding": "0 20px"
+          },
+          "listItem": {
+            "container": {
+              "background": "none",
+              "borderBottom": "1px solid rgba(255, 255, 255, 0.1)",
+              "padding": "10px 0",
+              "display": "flex",
+              "alignItems": "center",
+              "justifyContent": "space-between"
+            },
+            "dayText": {
+              "color": "#FFFFFF",
+              "fontSize": "16px"
+            },
+            "conditionIcon": {
+              "fill": "#FFFFFF",
+              "size": "24px"
+            },
+            "temperatureText": {
+              "color": "#FFFFFF",
+              "fontSize": "16px"
+            }
+          }
+        }
+      }
+    },
+    "visualEffects": {
+      "shadows": [
+        {
+          "elements": ["mainWeatherDisplay.weatherIcon", "tomorrowSummaryCard.weatherIcon"],
+          "spec": "0 8px 16px rgba(0, 0, 0, 0.2)"
+        },
+        {
+          "elements": ["detailCards.container", "tomorrowSummaryCard.container"],
+          "spec": "0 4px 10px rgba(0, 0, 0, 0.2)"
+        },
+        {
+          "elements": ["hourlyForecastContainer.forecastItem.container"],
+          "spec": "0 2px 5px rgba(0, 0, 0, 0.1)"
+        }
+      ],
+      "gradients": [
+        {
+          "elements": ["appBackground"],
+          "type": "linear",
+          "direction": "180deg",
+          "colors": [
+            {"stop": "0%", "color": "#3147F8"},
+            {"stop": "100%", "color": "#29007A"}
+          ]
+        },
+        {
+          "elements": ["dailyForecastScreen.background"],
+          "type": "linear",
+          "direction": "180deg",
+          "colors": [
+            {"stop": "0%", "color": "#596EFF"},
+            {"stop": "100%", "color": "#212D8C"}
+          ]
+        }
+      ],
+      "borderRadius": [
+        {"elements": ["detailCards.container"], "radius": "15px"},
+        {"elements": ["hourlyForecastContainer.forecastItem.container"], "radius": "10px"},
+        {"elements": ["tomorrowSummaryCard.container"], "radius": "20px"}
+      ]
+    },
+    "componentStates": {
+      "hourlyForecastItem": {
+        "default": {
+          "background": "#22204E"
+        },
+        "active": {
+          "background": "#596EFF"
+        }
+      }
+    },
+    "doNotRules": [
+      "DO NOT apply gradient background to icons or text elements. Gradients are exclusively for large container backgrounds (app background, main cards) as specified.",
+      "DO NOT apply shadow effects to text or small icons unless explicitly specified (e.g., large weather icons). Shadows are primarily for container cards and prominent weather icons.",
+      "DO NOT use a border on any card or button. All defined containers use background fills or gradients, not borders.",
+      "DO NOT apply hover or active states to static text or display-only icons. Only interactive elements like hourly forecast items have state changes."
+    ]
+  }
+}
